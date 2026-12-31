@@ -1,0 +1,19 @@
+# Dependencias principales (compatible con Python 3.9 - 3.12 en Windows)
+SpeechRecognition>=3.10.4
+PyAudio>=0.2.11
+edge-tts>=6.1.12
+gTTS>=2.5.4
+pygame>=2.5.2
+pyttsx3>=2.90
+requests>=2.31.0
+pywhatkit>=5.4
+
+# Control nativo de volumen en Windows (sin SetVol.exe)
+pycaw>=20240210
+comtypes>=1.4.6
+
+# Opcional: atajo global win+shift+i
+keyboard>=0.13.5
+
+# Empaquetado a ejecutable Windows (.exe)
+pyinstaller>=6.0.0
